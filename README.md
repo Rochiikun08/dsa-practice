@@ -30,3 +30,4 @@ Solutions to LeetCode problems, written in Python.
 | 205 | Isomorphic Strings | Easy | Yes |
 | 167 | Two Sum II | Medium | Yes |
 | 11 | Container With Most Water | Medium | Yes |
+| 643 | Maximum Average Subarray I | Easy | Yes |
