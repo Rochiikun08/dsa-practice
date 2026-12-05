@@ -31,3 +31,4 @@ Solutions to LeetCode problems, written in Python.
 | 167 | Two Sum II | Medium | Yes |
 | 11 | Container With Most Water | Medium | Yes |
 | 643 | Maximum Average Subarray I | Easy | Yes |
+| 3 | Longest Substring Without Repeating Characters | Medium | Yes |
