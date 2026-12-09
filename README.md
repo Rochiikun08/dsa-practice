@@ -33,3 +33,5 @@ Solutions to LeetCode problems, written in Python.
 | 643 | Maximum Average Subarray I | Easy | Yes |
 | 3 | Longest Substring Without Repeating Characters | Medium | Yes |
 | 209 | Minimum Size Subarray Sum | Medium | Yes |
+| 704 | Binary Search Algorithm | Easy | Yes |
+| 704 | Binary Search | Easy | Yes |
