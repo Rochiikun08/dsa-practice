@@ -35,3 +35,4 @@ Solutions to LeetCode problems, written in Python.
 | 209 | Minimum Size Subarray Sum | Medium | Yes |
 | 704 | Binary Search Algorithm | Easy | Yes |
 | 704 | Binary Search | Easy | Yes |
+| 35 | Search Insert Position | Easy | Yes |
