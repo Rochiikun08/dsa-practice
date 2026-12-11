@@ -36,3 +36,4 @@ Solutions to LeetCode problems, written in Python.
 | 704 | Binary Search Algorithm | Easy | Yes |
 | 704 | Binary Search | Easy | Yes |
 | 35 | Search Insert Position | Easy | Yes |
+| 69 | Square Root x | Easy | Yes |
