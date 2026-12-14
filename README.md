@@ -38,3 +38,4 @@ Solutions to LeetCode problems, written in Python.
 | 35 | Search Insert Position | Easy | Yes |
 | 69 | Square Root x | Easy | Yes |
 | 153 | Find Minimum Rotated Sorted Array | Medium | No |
+| 74 | Search a 2D Matrix | Medium | Yes |
