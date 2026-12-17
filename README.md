@@ -40,3 +40,4 @@ Solutions to LeetCode problems, written in Python.
 | 153 | Find Minimum Rotated Sorted Array | Medium | No |
 | 74 | Search a 2D Matrix | Medium | Yes |
 | 20 | Valid Parentheses | Easy | Yes |
+| 155 | Min Stack | Medium | Yes |
