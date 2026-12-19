@@ -42,3 +42,4 @@ Solutions to LeetCode problems, written in Python.
 | 20 | Valid Parentheses | Easy | Yes |
 | 155 | Min Stack | Medium | Yes |
 | 232 | Implement Queue Using Stacks | Easy | Yes |
+| 150 | Evaluate Reverse Polish Notation | Medium | Yes |
