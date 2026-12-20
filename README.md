@@ -43,3 +43,4 @@ Solutions to LeetCode problems, written in Python.
 | 155 | Min Stack | Medium | Yes |
 | 232 | Implement Queue Using Stacks | Easy | Yes |
 | 150 | Evaluate Reverse Polish Notation | Medium | Yes |
+| 739 | Daily Temperatures | Medium | Yes |
