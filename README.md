@@ -44,3 +44,4 @@ Solutions to LeetCode problems, written in Python.
 | 232 | Implement Queue Using Stacks | Easy | Yes |
 | 150 | Evaluate Reverse Polish Notation | Medium | Yes |
 | 739 | Daily Temperatures | Medium | Yes |
+| 225 | Implement Stack Using Queues | Easy | Yes |
