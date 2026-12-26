@@ -45,3 +45,5 @@ Solutions to LeetCode problems, written in Python.
 | 150 | Evaluate Reverse Polish Notation | Medium | Yes |
 | 739 | Daily Temperatures | Medium | Yes |
 | 225 | Implement Stack Using Queues | Easy | Yes |
+| 15 | 3Sum | Medium | Yes |
+| 238 | Product of Arrays Except Self | Medium | Yes |
