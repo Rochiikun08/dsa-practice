@@ -48,3 +48,4 @@ Solutions to LeetCode problems, written in Python.
 | 15 | 3Sum | Medium | Yes |
 | 238 | Product of Arrays Except Self | Medium | Yes |
 | 128 | Longest Consecutive Sequence | Medium | Yes |
+| 560 | Subarray Sum Equals K | Medium | Yes |
